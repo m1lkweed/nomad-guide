@@ -1,4 +1,9 @@
 # **Nomad Guide**
+
+## Clarification
+
+The term "digital nomad" in this guide is different from the normal definition. It normally refers to someone who travels freely while maintaining a technological connection. Here, it refers to a nomadic *digital* identity. These are tools which, either by design or as an option, can be used without needing any form of account login. Digital nomads of the first kind are free to fork this repo or submit tools they use as an Issue, but this readme is intended to remain registration-free.
+
 ### **No-registration chat**
 - <https://hack.chat/>
 - <https://4chan.org/>
