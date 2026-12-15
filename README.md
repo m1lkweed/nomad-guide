@@ -135,6 +135,7 @@ The term "digital nomad" in this guide is different from the normal definition. 
 - <https://mytempsms.com/>
 - <https://receive-sms.cc/>
 - <https://temp-numbers.net/>
+- <https://receive-smss.live/>
 
 ### **No-registration throwaway phone numbers (send-only)**
 - <https://numlookup.com/>
