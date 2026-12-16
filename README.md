@@ -150,6 +150,9 @@ The term "digital nomad" in this guide is different from the normal definition. 
 - <https://betternet.co/>
 - <https://dongtaiwang.com/home_en.php>
 
+### **No-registration mobile data / eSIMs**
+- <https://privesim.com/> (paid, accepts Monero, Bitcoin, Lightning and other crypto, no account required)
+
 ### **No-registration physical mail proxies (receive-only)**
 - <https://www.thinkpenguin.com/gnu-linux/privacy-proxy-purchase-physical-goods-proxy/> (paid, accepts crypto)
 
