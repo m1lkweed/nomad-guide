@@ -171,6 +171,7 @@ The term "digital nomad" in this guide is different from the normal definition. 
 - <https://sideshift.ai/>
 - <https://xchange.me/>
 - <https://morphtoken.com/>
+- <https://nanswap.com/> (300+ coins including Nano (XNO) and Bitcoin, no registration or email)
 - <https://www.bitrefill.com/> (crypto to giftcards)
 
 ## License
