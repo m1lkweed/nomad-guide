@@ -172,6 +172,7 @@ The term "digital nomad" in this guide is different from the normal definition. 
 - <https://xchange.me/>
 - <https://morphtoken.com/>
 - <https://nanswap.com/> (300+ coins including Nano (XNO) and Bitcoin, no registration or email)
+- <https://silent.exchange/?s=l-nomadguide> (1,100+ coins and networks, no registration or email; also on Tor and I2P)
 - <https://www.bitrefill.com/> (crypto to giftcards)
 
 ## License
