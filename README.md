@@ -153,6 +153,14 @@ The term "digital nomad" in this guide is different from the normal definition. 
 
 ### **No-registration eSIMs**
 - <https://privesim.com/> (paid, accepts crypto)
+- <https://pikasim.com/> (paid, accepts crypto, also on [TOR](<http://77mlhb4yz4kcg24ewnpevy3balbkb5jwknnriq6ximdpn4r4pzai3qad.onion/>))
+- <https://01esim.com/> (paid, accepts crypto)
+- <https://0xesim.io/> (paid, accepts crypto)
+- <https://cryptoesim.io/> (paid, accepts crypto)
+- <https://ledgersim.com/> (paid, accepts crypto)
+- <https://nadanada.me/> (paid, accepts crypto)
+- <https://simsup.com/> (paid, accepts crypto, also on [TOR](<http://simsupnetmndawo6ufx2olgkovjo56ktha6on6roakggewht3sglk6id.onion/>) and [I2P](<http://simsupcpxvlsty5frtqat2bqu5cwzw3sxwy6hosmjemizdb4bzaq.b32.i2p>))
+- <https://torisim.com/> (paid, accepts crypto, also on [TOR](<http://torisim5dvxb7mblsstta7kqcqpf4zrun7rtfxq25xbcnhbj3rcssgad.onion/>))
 
 ### **No-registration physical mail proxies (receive-only)**
 - <https://www.thinkpenguin.com/gnu-linux/privacy-proxy-purchase-physical-goods-proxy/> (paid, accepts crypto)
