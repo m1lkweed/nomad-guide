@@ -181,6 +181,7 @@ The term "digital nomad" in this guide is different from the normal definition. 
 - <https://morphtoken.com/>
 - <https://nanswap.com/>
 - <https://silent.exchange/> (also on [TOR](<silentxwxzkwpftbscmuwy5yuxbfvgzb2nlpzgc26rd4sdmimtujblid.onion>) and [I2P](<silentexchange.i2p>))
+- <https://changoo.io/>
 - <https://www.bitrefill.com/> (crypto to giftcards)
 
 ## License
