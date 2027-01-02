@@ -150,6 +150,7 @@ The term "digital nomad" in this guide is different from the normal definition. 
 - <https://vpngate.net/>
 - <https://betternet.co/>
 - <https://dongtaiwang.com/home_en.php>
+- <https://proxyworkbench.com/> (free, open source, also finds free proxies)
 
 ### **No-registration eSIMs**
 - <https://privesim.com/> (paid, accepts crypto)
